@@ -71,22 +71,6 @@
 
 ---
 
-# 📈 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=akshita-rawat&show_icons=true&theme=tokyonight&hide_border=true&hide=contribs&cache_seconds=21600" alt="Akshita's GitHub stats"/>
-</p>
-
----
-
-# 📊 GitHub Activity
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=akshita-rawat&theme=tokyo-night&hide_border=true&area=true" alt="Akshita's GitHub activity graph"/>
-</p>
-
----
-
 # 🎓 Education & Learning
 
 - 🎓 B.Tech Computer Science Engineering — Presidency University, Bengaluru
