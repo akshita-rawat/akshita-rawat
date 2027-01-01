@@ -1,4 +1,3 @@
-
 <p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&text=Akshita%20Rawat&fontAlign=50&fontSize=60&animation=fadeIn&fontColor=ffffff"/>
 </p>
@@ -75,7 +74,15 @@
 # 📈 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&hide=contribs&cache_seconds=86400"/>
+<img src="https://github-readme-stats.vercel.app/api?username=akshita-rawat&show_icons=true&theme=tokyonight&hide_border=true&hide=contribs&cache_seconds=21600" alt="Akshita's GitHub stats"/>
+</p>
+
+---
+
+# 📊 GitHub Activity
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=akshita-rawat&theme=tokyo-night&hide_border=true&area=true" alt="Akshita's GitHub activity graph"/>
 </p>
 
 ---
@@ -108,11 +115,11 @@
 
 <p align="center">
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/akshita-rawat-81478b34b">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/akshita-rawat">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -123,7 +130,11 @@
 # 🐍 Contribution Snake
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akshita-rawat/akshita-rawat/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akshita-rawat/akshita-rawat/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/akshita-rawat/akshita-rawat/output/github-contribution-grid-snake.svg"/>
+</picture>
 </p>
 
 ---
