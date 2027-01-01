@@ -1,34 +1,37 @@
+
 <p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&text=Akshita%20Rawat&fontAlign=50&fontSize=60&animation=fadeIn&fontColor=ffffff"/>
 </p>
 
-<h3 align="center"> 
+<h3 align="center">
 💻 Computer Science Student • 🤖 AI & Data Science Learner • 📚 Tech Enthusiast
 </h3>
 
 <p align="center">
 🎓 B.Tech Computer Science Engineering @ Presidency University, Bengaluru <br>
 🎓 BS Data Science & Applications @ IIT Madras (Diploma Level) <br>
-📚 Learning through NPTEL Courses
+📚 NPTEL Learner
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&pause=1000&center=true&vCenter=true&width=1000&lines=Computer+Science+Student;Aspiring+Software+Developer;Data+Science+Learner;Machine+Learning+Explorer;Learning+AI+and+Technology;Building+My+Future+🚀"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&pause=1000&center=true&vCenter=true&width=1000&lines=Computer+Science+Student;Aspiring+Software+Developer;Data+Science+Learner;Machine+Learning+Explorer;AI+and+Technology+Enthusiast;Always+Learning+and+Building"/>
 </p>
+
+---
 
 # 🚀 About Me
 
-<img align="right" width="320" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif"/>
+<img align="right" width="300" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif"/>
 
 ### 👩‍💻 Who Am I?
 
-* 🎓 B.Tech CSE Student at Presidency University, Bengaluru
-* 🎓 Pursuing BS in Data Science & Applications from IIT Madras (Diploma Level)
-* 📚 Currently completing courses through NPTEL
-* 🤖 Exploring Artificial Intelligence & Machine Learning
-* 📊 Interested in Data Science and Analytics
-* 💻 Learning Programming, DSA and Software Development
-* 🚀 Passionate about Technology and Continuous Learning
+- 🎓 B.Tech CSE Student at Presidency University, Bengaluru
+- 🎓 Pursuing BS in Data Science & Applications from IIT Madras
+- 📚 Learning through NPTEL courses
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 📊 Interested in Data Science and Analytics
+- 💻 Developing programming, DSA and software development skills
+- 🚀 Passionate about learning new technologies and solving problems
 
 <br clear="right"/>
 
@@ -39,37 +42,37 @@
 ```text
 🤖 Artificial Intelligence
 🧠 Machine Learning
-📊 Data Science
+📊 Data Science & Analytics
 💻 Data Structures & Algorithms
 🐍 Python Programming
-📚 NPTEL & IIT Madras BS Coursework
+🌐 Software Development
+📚 IIT Madras & NPTEL Coursework
 ```
 
 ---
 
 # 🛠️ Tech Stack
 
-### 💻 Languages
+### 💻 Programming Languages
 
 <p align="center">
-<!-- Add only the languages you actually know -->
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java"/>
 </p>
 
 ### 📊 Data Science & AI
 
 <p align="center">
-
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
-
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/Machine_Learning-orange?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data_Analytics-blue?style=for-the-badge"/>
+</p>
 
-<img src="https://img.shields.io/badge/Data_Science-blue?style=for-the-badge"/>
+### ⚙️ Tools & Technologies
 
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,linux,mysql"/>
 </p>
 
 ---
@@ -77,17 +80,12 @@
 # 📈 GitHub Stats
 
 <p align="center">
-
 <img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
-
 <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
-
 </p>
 
 <p align="center">
-
 <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
-
 </p>
 
 ---
@@ -95,38 +93,24 @@
 # 📊 GitHub Analytics
 
 <p align="center">
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_GITHUB_USERNAME&theme=tokyonight"/>
-
 </p>
 
 <p align="center">
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_GITHUB_USERNAME&theme=tokyonight"/>
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YOUR_GITHUB_USERNAME&theme=tokyonight"/>
-
 </p>
 
 ---
 
-# 🏆 Education & Learning
+# 🎓 Education & Learning
 
-<p align="center">
-
-🎓 B.Tech Computer Science Engineering — Presidency University, Bengaluru
-
-🎓 BS in Data Science & Applications — IIT Madras (Diploma Level)
-
-📚 NPTEL Certified Course Learner
-
-💻 Building Programming and Software Development Skills
-
-🤖 Exploring Artificial Intelligence and Machine Learning
-
-📊 Developing Data Science and Analytics Skills
-
-</p>
+- 🎓 B.Tech Computer Science Engineering — Presidency University, Bengaluru
+- 🎓 BS Data Science & Applications — IIT Madras (Diploma Level)
+- 📚 NPTEL Courses and Certifications
+- 💻 Programming and Software Development
+- 🤖 Artificial Intelligence and Machine Learning
+- 📊 Data Science and Analytics
 
 ---
 
@@ -137,8 +121,8 @@
 🤖 Build AI & Machine Learning Projects
 📊 Strengthen Data Science Skills
 💻 Improve Data Structures & Algorithms
-📚 Complete IIT Madras BS Degree
-🌱 Continuously Learn and Build
+🎓 Complete IIT Madras BS Degree
+🌱 Continuously Learn, Build and Grow
 ```
 
 ---
@@ -146,8 +130,6 @@
 # 📫 Connect With Me
 
 <p align="center">
-
-<!-- Replace these links with your own -->
 
 <a href="YOUR_LINKEDIN_URL">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -161,7 +143,7 @@
 
 ---
 
-## 🐍 Contribution Snake
+# 🐍 Contribution Snake
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
