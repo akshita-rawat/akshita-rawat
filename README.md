@@ -2,7 +2,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&text=Akshita%20Rawat&fontAlign=50&fontSize=60&animation=fadeIn&fontColor=ffffff"/>
 </p>
 
-<h3 align="center">
+<h3 align="center"> 
 💻 Computer Science Student • 🤖 AI & Data Science Learner • 📚 Tech Enthusiast
 </h3>
 
